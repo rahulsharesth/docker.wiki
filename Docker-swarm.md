@@ -1,3 +1,4 @@
+# Create machine
 
 docker-machine create --driver virtualbox manager
 
@@ -9,6 +10,8 @@ eval $(docker-machine env manager)
 
 docker-machine ls   (* is active)
 
+# Pull Image
+
 docker pull rahulsharesth/myimage
 
 docker run -itd --name cat-app -p 8000:5000 rahulsharesth/myimage
@@ -19,6 +22,8 @@ Example -
 192.168.99.100:2376 manager
 192.168.99.101:2376 worker1
 192.168.99.102:2376 worker2
+
+# Swarm
 
 docker swarm init --advertise-addr 192.168.99.100:2376
 
