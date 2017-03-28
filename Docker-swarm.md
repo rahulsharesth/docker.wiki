@@ -18,6 +18,11 @@ eval $(docker-machine env manager)
 
 docker-machine ls   (* is active)
 
+Example - 
+192.168.99.100:2376 manager
+192.168.99.101:2376 worker1
+192.168.99.102:2376 worker2
+
 You could open three terminal for VM(s)
 docker-machine ssh manager
 docker-machine ssh worker1
@@ -31,14 +36,9 @@ docker pull rahulsharesth/myimage
 
 docker run -itd --name cat-app -p 8000:5000 rahulsharesth/myimage
 
-docker-machine ls
+docker container ls
 
-Example - 
-192.168.99.100:2376 manager
-192.168.99.101:2376 worker1
-192.168.99.102:2376 worker2
-
-http://192.168.99.100:8000
+Open browser - http://192.168.99.100:8000
 
 # 4. Create the Swarm
 
