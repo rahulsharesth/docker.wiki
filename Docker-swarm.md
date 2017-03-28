@@ -42,17 +42,17 @@ Open browser - http://192.168.99.100:8000
 
 # 4. Create the Swarm
 
-docker swarm init --advertise-addr 192.168.99.100:2376 --listen-adr eth0
+docker swarm init --advertise-addr 192.168.99.100:2376
 
 # 5. Join the Swarm
 
 docker-machine ssh worker1
 
-docker swarm join 192.168.99.102:2376
+docker swarm join --token <<>> 192.168.99.100
 
 docker-machine ssh worker2
 
-docker swarm join 192.168.99.102:2376
+docker swarm join --token <<>> 192.168.99.100
 
 # 6. Create Network - 
 
