@@ -84,6 +84,8 @@ Scale the number of containers in the **web** service to 7 with the `docker serv
 
 docker service update --replicas 7 cat-app
 
+docker service ls
+
 docker service ps <<>>
 
 # 8. Check the containers -
