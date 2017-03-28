@@ -18,7 +18,10 @@ eval $(docker-machine env manager)
 
 docker-machine ls   (* is active)
 
+You could open three terminal for VM(s)
 docker-machine ssh manager
+docker-machine ssh worker1
+docker-machine ssh worker2
 
 # 2. Pull Image from Docker Hub - 
 
