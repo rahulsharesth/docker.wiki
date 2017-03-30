@@ -20,13 +20,19 @@ docker-machine ls   (* is active)
 
 Example - 
 192.168.99.100:2376 manager
+
 192.168.99.101:2376 worker1
+
 192.168.99.102:2376 worker2
 
 You could open three terminal for VM(s)
+
 docker-machine ssh manager
+
 docker-machine ssh worker1
+
 docker-machine ssh worker2
+
 
 # 2. Pull Image from Docker Hub - 
 
